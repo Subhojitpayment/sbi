@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subhojit Biswas</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 20px; background-color: #f4f4f9; }
+        .card { background: #fff; max-width: 350px; margin: 50px auto; padding: 25px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        h2 { margin-bottom: 25px; color: #333; }
+        .pay-btn { padding: 14px 20px; font-size: 16px; background: #28a745; color: #fff; border: none; border-radius: 8px; text-decoration: none; display: block; margin-top: 25px; font-weight: bold; }
+        #qrcode { margin-top: 10px; display: flex; justify-content: center; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Subhojit Biswas</h2>
+        <div id="qrcode"></div>
+        <a id="upi-intent-link" href="upi://pay?pa=9477157910%40sbi&pn=Subhojit%20Biswas&cu=INR" class="pay-btn">Pay via UPI App</a>
+    </div>
+
+    <script>
+        new QRCode(document.getElementById("qrcode"), {
+            text: "upi://pay?pa=9477157910%40sbi&pn=Subhojit%20Biswas&cu=INR",
+            width: 200,
+            height: 200
+        });
+    </script>
+</body>
+</html>
